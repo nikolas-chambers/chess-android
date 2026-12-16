@@ -11,7 +11,7 @@ android {
         minSdk 24
         targetSdk 36
         versionCode 1
-        versionName "1.0"
+        versionName "1.0.0"
 
         // The engine .so is cross-compiled for arm64-v8a by ../build-native.sh
         // (this host is ARM64; the stable NDK toolchain is x86_64-only).
