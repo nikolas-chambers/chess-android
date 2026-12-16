@@ -55,8 +55,15 @@ jobs:
         run: |
           TAG="${GITHUB_REF_NAME}"
           mkdir -p dist
+          KS="$HOME/.android/debug.keystore"
+          if [ ! -f "$KS" ]; then
+            mkdir -p "$(dirname "$KS")"
+            keytool -genkeypair -keystore "$KS" -storepass android -keypass android \
+              -alias androiddebugkey -keyalg RSA -keysize 2048 -validity 10000 \
+              -dname "CN=Android Debug,O=Android,C=US"
+          fi
           "$ANDROID_HOME/build-tools/36.0.0/apksigner" sign \
-            --ks "$HOME/.android/debug.keystore" \
+            --ks "$KS" \
             --ks-pass pass:android --key-pass pass:android \
             --out "dist/Chess-${TAG}-release.apk" \
             app/build/outputs/apk/release/app-release-unsigned.apk
