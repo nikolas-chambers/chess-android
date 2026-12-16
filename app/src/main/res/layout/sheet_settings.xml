@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Settings"
+            android:textColor="@color/on_surface"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView style="@style/SettingsHeading" android:text="Game mode" />
+
+        <com.google.android.material.button.MaterialButtonToggleGroup
+            android:id="@+id/groupMode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:selectionRequired="true"
+            app:singleSelection="true">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnModeEngine"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Vs Computer" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnModeTwo"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Two Players" />
+        </com.google.android.material.button.MaterialButtonToggleGroup>
+
+        <TextView style="@style/SettingsHeading" android:text="Play as" />
+
+        <com.google.android.material.button.MaterialButtonToggleGroup
+            android:id="@+id/groupSide"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:selectionRequired="true"
+            app:singleSelection="true">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSideWhite"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="White" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSideBlack"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Black" />
+        </com.google.android.material.button.MaterialButtonToggleGroup>
+
+        <TextView style="@style/SettingsHeading" android:text="Difficulty" />
+
+        <com.google.android.material.button.MaterialButtonToggleGroup
+            android:id="@+id/groupDifficulty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:selectionRequired="true"
+            app:singleSelection="true">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnDiff0"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Beginner" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnDiff1"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Casual" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnDiff2"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Strong" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnDiff3"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Master" />
+        </com.google.android.material.button.MaterialButtonToggleGroup>
+
+        <TextView style="@style/SettingsHeading" android:text="Engine personality" />
+
+        <com.google.android.material.button.MaterialButtonToggleGroup
+            android:id="@+id/groupPersonality"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:selectionRequired="true"
+            app:singleSelection="true">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPersBotvinnik"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Botvinnik" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPersTal"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Tal" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPersPetrosian"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Petrosian" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPersSmyslov"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Smyslov" />
+        </com.google.android.material.button.MaterialButtonToggleGroup>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="4dp"
+            android:text="Botvinnik: all-rounder · Tal: aggressive attacker · Petrosian: solid defender · Smyslov: endgame artist. Difficulty and personality apply from the engine's next move."
+            android:textColor="@color/on_surface_variant"
+            android:textSize="13sp" />
+
+        <TextView style="@style/SettingsHeading" android:text="Board" />
+
+        <com.google.android.material.button.MaterialButtonToggleGroup
+            android:id="@+id/groupBoard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:selectionRequired="true"
+            app:singleSelection="true">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnBoardBrown"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Lichess Brown" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnBoardGreen"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Tournament Green" />
+        </com.google.android.material.button.MaterialButtonToggleGroup>
+
+        <com.google.android.material.button.MaterialButtonToggleGroup
+            android:id="@+id/groupBoard2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            app:selectionRequired="true"
+            app:singleSelection="true">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnBoardWalnut"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Walnut" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnBoardSlate"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Slate Blue" />
+        </com.google.android.material.button.MaterialButtonToggleGroup>
+
+        <TextView style="@style/SettingsHeading" android:text="Pieces" />
+
+        <com.google.android.material.button.MaterialButtonToggleGroup
+            android:id="@+id/groupPieces"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:selectionRequired="true"
+            app:singleSelection="true">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPiecesClassic"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Classic" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPiecesIvory"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Ivory &amp; Ebony" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPiecesOutline"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Outline" />
+        </com.google.android.material.button.MaterialButtonToggleGroup>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="12dp"
+            android:text="Board and piece choices are saved and used as your default every time you open the app."
+            android:textColor="@color/on_surface_variant"
+            android:textSize="13sp" />
+    </LinearLayout>
+</ScrollView>

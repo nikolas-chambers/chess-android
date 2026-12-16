@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Gold knight-head glyph on dark; a simple heraldic silhouette. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#C9A86A"
+        android:pathData="M34,86 L34,78 L46,78 L46,70 L62,70 L62,78 L74,78 L74,86 Z" />
+    <path
+        android:fillColor="#C9A86A"
+        android:pathData="M38,72 L38,52 Q38,34 52,26 L44,18 L58,20 Q74,26 74,44 L74,54 L62,54 L58,64 L48,58 L42,66 L42,72 Z" />
+    <path
+        android:fillColor="#171310"
+        android:pathData="M58,38 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+</vector>

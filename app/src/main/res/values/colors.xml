@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Warm near-black surfaces + sparingly used gold primary (Material 3 roles). -->
+    <color name="bg">#171310</color>
+    <color name="surface">#221C16</color>
+    <color name="surface_container">#2A231B</color>
+    <color name="primary_gold">#C9A86A</color>
+    <color name="on_primary">#241A0C</color>
+    <color name="on_surface">#EFE7DA</color>
+    <color name="on_surface_variant">#B8AB98</color>
+    <color name="outline">#4A4033</color>
+    <color name="ic_launcher_background">#171310</color>
+</resources>

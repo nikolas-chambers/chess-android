@@ -1,0 +1,3 @@
+[submodule "quantum-knight"]
+	path = quantum-knight
+	url = git@github.com-nikc:nikolas-chambers/quantum-knight.git
